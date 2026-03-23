@@ -1,0 +1,14 @@
+{
+  "name": "imagine",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:web": "npm --prefix frontend run dev -- --host",
+    "dev:api": "python -m uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

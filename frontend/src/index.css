@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  --bg: #070a11;
+  --text: #f2efe8;
+  --text-soft: #d7d1c7;
+  --muted: #8b95a7;
+  --border: rgba(255, 255, 255, 0.08);
+  --display: 'Space Grotesk', sans-serif;
+  --sans: 'IBM Plex Sans', sans-serif;
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(242, 179, 93, 0.1), transparent 26%),
+    linear-gradient(180deg, #080b12, #05070c);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+p,
+h1,
+h2 {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
